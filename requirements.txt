@@ -1,0 +1,5 @@
+ursina
+mediapipe
+opencv-python
+numpy
+pygame
